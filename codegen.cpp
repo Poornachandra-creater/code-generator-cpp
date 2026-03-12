@@ -1,6 +1,5 @@
 // ============================================================
 //          CODE GENERATOR - COMPILER DESIGN PROJECT
-//          Beginner Project in C++
 // ============================================================
 
 #include <iostream>
